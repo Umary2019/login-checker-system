@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin1",
+      "password": "$2b$10$4gL2y7ODTW.8gVtfjDWjn.YTQdeQ65yXyvJ9/mHtFBP.l3LcyYWTy",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "staff1",
+      "password": "staffpass",
+      "role": "staff"
+    },
+    {
+      "id": 5,
+      "username": "Umary2019",
+      "password": "Umar@2019",
+      "role": "admin"
+    },
+    {
+      "id": 6,
+      "username": "umary2019",
+      "password": "$2b$10$y.FxsWCtFsgFOoM.dhgrAue7Lj3W5dzilgb3qXfNztT6jYoW5Mqfq",
+      "role": "staff"
+    }
+  ],
+  "nextId": 7
+}

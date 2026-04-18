@@ -1,0 +1,1 @@
+[2026-04-18T10:19:20.510Z] [IP: ::ffff:127.0.0.1] [DESC: Suspicious input detected] [INPUT: admin1' OR '1'='1]
